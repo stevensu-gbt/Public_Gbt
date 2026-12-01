@@ -3,24 +3,25 @@
   "site": "hkjc",
   "task": "oncc-real-live-record",
   "recordMode": "live-end-or-900s-h264-compress-if-needed",
-  "capturedAt": "2026-11-28T13:28:50.684Z",
-  "capturedAtTaipei": "2026-11-28 21:28:50 Asia/Taipei",
-  "taipeiDate": "2026-11-28",
+  "capturedAt": "2026-12-01T13:29:12.902Z",
+  "capturedAtTaipei": "2026-12-01 21:29:12 Asia/Taipei",
+  "taipeiDate": "2026-12-01",
   "liveUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
   "targetUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
   "finalUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
   "lastObservedUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
   "maxRecordSeconds": 900,
   "recordEndTimeTaipei": null,
-  "effectiveRecordSeconds": 361.32,
+  "effectiveRecordSeconds": 345.76,
   "videoPreset": "veryfast",
   "videoTargetBytes": 41500000,
   "videoHardLimitBytes": 45000000,
-  "videoKbps": 918,
-  "videoMaxrateKbps": 946,
-  "videoBufsizeKbps": 1892,
-  "latestMp4Bytes": 40187895,
+  "videoKbps": 960,
+  "videoMaxrateKbps": 989,
+  "videoBufsizeKbps": 1978,
+  "latestMp4Bytes": 39854550,
   "outputFiles": [
+    "before-record.png",
     "ready-record.png",
     "end-record.png",
     "latest.mp4",
@@ -38,16 +39,16 @@
     "allSeven": true,
     "ballCount": 7,
     "emptyObserved": true,
-    "stableSeconds": 1.001,
+    "stableSeconds": 1.004,
     "samples": 11,
-    "armedAgeSeconds": 21.548,
+    "armedAgeSeconds": 2.406,
     "layoutOffset": [
       4,
-      4
+      0
     ],
     "profile": "hkjc",
-    "confirmedAt": "2026-11-28T13:34:46.022Z",
-    "recordingSecondsAtConfirmation": 356,
+    "confirmedAt": "2026-12-01T13:34:52.620Z",
+    "recordingSecondsAtConfirmation": 340,
     "postRollSeconds": 5
   },
   "completionDetector": {
@@ -63,7 +64,7 @@
     "details": [
       {
         "index": 0,
-        "time": 12.203003,
+        "time": 15.763946,
         "readyState": 4,
         "paused": false,
         "ended": false,
@@ -71,33 +72,33 @@
         "width": 680,
         "height": 383,
         "visible": true,
-        "frames": 9
+        "frames": 48
       }
     ],
     "evidence": "VIDEO_PROGRESS"
   },
-  "recordingStartedAt": "2026-11-28T13:28:50.698Z",
-  "recordingStartedAtTaipei": "2026-11-28 21:28:50 Asia/Taipei",
-  "recordingEndedAt": "2026-11-28T13:34:52.433Z",
-  "recordingEndedAtTaipei": "2026-11-28 21:34:52 Asia/Taipei",
-  "wallRecordSeconds": 362,
+  "recordingStartedAt": "2026-12-01T13:29:12.912Z",
+  "recordingStartedAtTaipei": "2026-12-01 21:29:12 Asia/Taipei",
+  "recordingEndedAt": "2026-12-01T13:34:58.994Z",
+  "recordingEndedAtTaipei": "2026-12-01 21:34:58 Asia/Taipei",
+  "wallRecordSeconds": 346,
   "mediaActivity": {
     "flvActive": false,
     "mediaRecent": true,
     "flvEofAgeMs": null,
     "flvBytes": 0,
-    "segments": 130,
+    "segments": 124,
     "counts": {
-      "manifest": 64,
-      "segment": 65
+      "manifest": 62,
+      "segment": 62
     }
   },
-  "rawMp4Bytes": 62136954,
+  "rawMp4Bytes": 60130126,
   "reencoded": true,
   "github": {
-    "runId": "46149741539",
-    "runNumber": "163",
+    "runId": "46656607543",
+    "runNumber": "166",
     "runAttempt": "1",
-    "headSha": "6cd683a23b6e1d8795b42e0160de4c48415ef126"
+    "headSha": "f684745bf805120a110244888acd2c332ee90e96"
   }
 }
