@@ -3,25 +3,24 @@
   "site": "hkjc",
   "task": "oncc-real-live-record",
   "recordMode": "live-end-or-900s-h264-compress-if-needed",
-  "capturedAt": "2026-12-01T13:29:12.902Z",
-  "capturedAtTaipei": "2026-12-01 21:29:12 Asia/Taipei",
-  "taipeiDate": "2026-12-01",
+  "capturedAt": "2026-12-03T13:27:47.316Z",
+  "capturedAtTaipei": "2026-12-03 21:27:47 Asia/Taipei",
+  "taipeiDate": "2026-12-03",
   "liveUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
   "targetUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
   "finalUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
-  "lastObservedUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
+  "lastObservedUrl": "https://tv.on.cc/",
   "maxRecordSeconds": 900,
   "recordEndTimeTaipei": null,
-  "effectiveRecordSeconds": 345.76,
+  "effectiveRecordSeconds": 719.76,
   "videoPreset": "veryfast",
   "videoTargetBytes": 41500000,
   "videoHardLimitBytes": 45000000,
-  "videoKbps": 960,
-  "videoMaxrateKbps": 989,
-  "videoBufsizeKbps": 1978,
-  "latestMp4Bytes": 39854550,
+  "videoKbps": 461,
+  "videoMaxrateKbps": 475,
+  "videoBufsizeKbps": 950,
+  "latestMp4Bytes": 33191010,
   "outputFiles": [
-    "before-record.png",
     "ready-record.png",
     "end-record.png",
     "latest.mp4",
@@ -31,31 +30,17 @@
     "latest.json"
   ],
   "mediaCandidates": [],
-  "recoveryCount": 0,
-  "stopReason": "SEVEN_BALLS_CONFIRMED",
+  "recoveryCount": 12,
+  "stopReason": "MAX_DURATION",
   "confirmedLiveEnd": false,
-  "sevenBallConfirmed": true,
-  "sevenBallCompletion": {
-    "allSeven": true,
-    "ballCount": 7,
-    "emptyObserved": true,
-    "stableSeconds": 1.004,
-    "samples": 11,
-    "armedAgeSeconds": 2.406,
-    "layoutOffset": [
-      4,
-      0
-    ],
-    "profile": "hkjc",
-    "confirmedAt": "2026-12-01T13:34:52.620Z",
-    "recordingSecondsAtConfirmation": 340,
-    "postRollSeconds": 5
-  },
+  "sevenBallConfirmed": false,
+  "sevenBallCompletion": null,
   "completionDetector": {
-    "status": "CONFIRMED",
+    "status": "ERROR",
     "fps": 10,
     "stableSeconds": 1,
-    "postRollSeconds": 5
+    "postRollSeconds": 5,
+    "error": "exit 1 null"
   },
   "baseUrlsCount": 1,
   "startEvidence": "VIDEO_PROGRESS",
@@ -64,7 +49,7 @@
     "details": [
       {
         "index": 0,
-        "time": 15.763946,
+        "time": 15.529652,
         "readyState": 4,
         "paused": false,
         "ended": false,
@@ -72,33 +57,46 @@
         "width": 680,
         "height": 383,
         "visible": true,
-        "frames": 48
+        "frames": 42
       }
     ],
     "evidence": "VIDEO_PROGRESS"
   },
-  "recordingStartedAt": "2026-12-01T13:29:12.912Z",
-  "recordingStartedAtTaipei": "2026-12-01 21:29:12 Asia/Taipei",
-  "recordingEndedAt": "2026-12-01T13:34:58.994Z",
-  "recordingEndedAtTaipei": "2026-12-01 21:34:58 Asia/Taipei",
-  "wallRecordSeconds": 346,
+  "liveMonitoringStartedAt": "2026-12-03T13:27:47.323Z",
+  "recordingStartPolicy": {
+    "minBalls": 5,
+    "stableSeconds": 0.6,
+    "minSamples": 5,
+    "fallbackAfterSeconds": 180,
+    "latestStartBeijing": "21:33:00",
+    "maxMonitoringSeconds": 900
+  },
+  "recordingStartedAt": "2026-12-03T13:30:47.848Z",
+  "recordingStartedAtTaipei": "2026-12-03 21:30:47 Asia/Taipei",
+  "recordingStartReason": "TIME_FALLBACK",
+  "recordingStartEvidence": null,
+  "monitoringSecondsBeforeRecording": 180.53,
+  "recordingEndedAt": "2026-12-03T13:42:48.009Z",
+  "recordingEndedAtTaipei": "2026-12-03 21:42:48 Asia/Taipei",
+  "wallRecordSeconds": 720,
   "mediaActivity": {
     "flvActive": false,
     "mediaRecent": true,
     "flvEofAgeMs": null,
     "flvBytes": 0,
-    "segments": 124,
+    "segments": 76,
     "counts": {
-      "manifest": 62,
-      "segment": 62
+      "manifest": 3,
+      "segment": 38
     }
   },
-  "rawMp4Bytes": 60130126,
+  "wallMonitoringSeconds": 901,
+  "rawMp4Bytes": 104590381,
   "reencoded": true,
   "github": {
-    "runId": "46656607543",
-    "runNumber": "166",
+    "runId": "47115817311",
+    "runNumber": "168",
     "runAttempt": "1",
-    "headSha": "f684745bf805120a110244888acd2c332ee90e96"
+    "headSha": "f41c7cabe76d41c832a98e6ba0145011ee9c82bf"
   }
 }
