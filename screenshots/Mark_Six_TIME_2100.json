@@ -5,8 +5,8 @@
   "finalUrl": "https://d2.innocenhigh.com/pc/#/",
   "title": "澳門六合彩官方網站",
   "status": 200,
-  "capturedAt": "2026-12-03T13:00:36.935Z",
-  "taipeiDate": "2026-12-03",
+  "capturedAt": "2026-12-04T13:00:35.433Z",
+  "taipeiDate": "2026-12-04",
   "screenshotMode": "random-config-url-viewport-with-browser-frame",
   "waitSeconds": 20,
   "viewport": {
@@ -16,7 +16,7 @@
   "slot": {
     "id": "2100",
     "label": "21:00",
-    "dateCompact": "20261203",
+    "dateCompact": "20261204",
     "source": "workflow-input"
   },
   "files": {
@@ -25,12 +25,12 @@
     "fixedSlotMetadata": "screenshots/Mark_Six_TIME_2100.json",
     "publicFixedSlotPreview": "screenshots/Mark_Six_TIME_2100.png",
     "publicFixedSlotMetadata": "screenshots/Mark_Six_TIME_2100.json",
-    "runArtifact": "macao-jc-browser-frame-2026-12-03T13-00-36-935Z.png"
+    "runArtifact": "macao-jc-browser-frame-2026-12-04T13-00-35-433Z.png"
   },
   "github": {
-    "runId": "47111058029",
-    "runNumber": "476",
+    "runId": "47339370559",
+    "runNumber": "478",
     "runAttempt": "1",
-    "headSha": "1652a415e7ac2b2703826cef243771ef2480f6a1"
+    "headSha": "a3743074df03de016dcb51e1fbe137610b91ae2f"
   }
 }
