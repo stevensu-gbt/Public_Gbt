@@ -1,12 +1,22 @@
 {
-  "url": "https://d2.innocenhigh.com/pc/",
-  "selectedUrl": "https://d2.innocenhigh.com/pc/",
+  "url": "https://d2.xiyangjia.com/pc/",
+  "selectedUrl": "https://d2.xiyangjia.com/pc/",
   "candidateUrlsCount": 2,
-  "finalUrl": "https://d2.innocenhigh.com/pc/#/",
+  "attemptedUrlsCount": 1,
+  "fallbackUsed": false,
+  "urlAttempts": [
+    {
+      "url": "https://d2.xiyangjia.com/pc/",
+      "status": 200,
+      "ok": true,
+      "finalUrl": "https://d2.xiyangjia.com/pc/#/"
+    }
+  ],
+  "finalUrl": "https://d2.xiyangjia.com/pc/#/",
   "title": "澳門六合彩官方網站",
   "status": 200,
-  "capturedAt": "2026-12-05T13:00:25.316Z",
-  "taipeiDate": "2026-12-05",
+  "capturedAt": "2026-12-06T13:00:51.513Z",
+  "taipeiDate": "2026-12-06",
   "screenshotMode": "random-config-url-viewport-with-browser-frame",
   "waitSeconds": 20,
   "viewport": {
@@ -16,7 +26,7 @@
   "slot": {
     "id": "2100",
     "label": "21:00",
-    "dateCompact": "20261205",
+    "dateCompact": "20261206",
     "source": "workflow-input"
   },
   "files": {
@@ -25,12 +35,12 @@
     "fixedSlotMetadata": "screenshots/Mark_Six_TIME_2100.json",
     "publicFixedSlotPreview": "screenshots/Mark_Six_TIME_2100.png",
     "publicFixedSlotMetadata": "screenshots/Mark_Six_TIME_2100.json",
-    "runArtifact": "macao-jc-browser-frame-2026-12-05T13-00-25-316Z.png"
+    "runArtifact": "macao-jc-browser-frame-2026-12-06T13-00-51-513Z.png"
   },
   "github": {
-    "runId": "47522532887",
-    "runNumber": "480",
+    "runId": "47652320346",
+    "runNumber": "482",
     "runAttempt": "1",
-    "headSha": "94739ef7b2cab12ec1939283ac420f25e41c7b5c"
+    "headSha": "a98108a8e53b452c7c8a2c2d0bc15294f2092186"
   }
 }
