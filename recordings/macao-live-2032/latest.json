@@ -3,23 +3,23 @@
   "site": "macao",
   "task": "macao-live-2032-record",
   "recordMode": "live-end-or-900s-h264-compress-if-needed",
-  "capturedAt": "2026-12-07T13:32:05.751Z",
-  "capturedAtTaipei": "2026-12-07 21:32:05 Asia/Taipei",
-  "taipeiDate": "2026-12-07",
+  "capturedAt": "2026-12-08T13:32:04.803Z",
+  "capturedAtTaipei": "2026-12-08 21:32:04 Asia/Taipei",
+  "taipeiDate": "2026-12-08",
   "liveUrl": "https://d2.xiyangjia.com/pc/#/live/2032",
   "targetUrl": "https://d2.xiyangjia.com/pc/#/live/2032",
   "finalUrl": "https://d2.xiyangjia.com/pc/#/live/2032",
   "lastObservedUrl": "https://d2.xiyangjia.com/pc/#/live/2032",
   "maxRecordSeconds": 900,
   "recordEndTimeTaipei": null,
-  "effectiveRecordSeconds": 41.6,
+  "effectiveRecordSeconds": 47.64,
   "videoPreset": "fast",
   "videoTargetBytes": 41500000,
   "videoHardLimitBytes": 45000000,
   "videoKbps": 1500,
   "videoMaxrateKbps": 1590,
   "videoBufsizeKbps": 3180,
-  "latestMp4Bytes": 6508878,
+  "latestMp4Bytes": 7628717,
   "outputFiles": [
     "before-record.png",
     "ready-record.png",
@@ -39,20 +39,20 @@
     "ballCount": 7,
     "emptyObserved": true,
     "fallbackMode": null,
-    "stableSeconds": 1.004,
+    "stableSeconds": 1.007,
     "samples": 11,
     "transientMisses": 0,
-    "recordingElapsedSeconds": 208.491,
+    "recordingElapsedSeconds": 208.46,
     "profile": "macao",
     "layoutOffset": [
       0,
       0
     ],
-    "yellowRingCoverage": 0.698,
-    "confirmedAt": "2026-12-07T13:35:34.517Z",
-    "recordingSecondsAtConfirmation": 37,
+    "yellowRingCoverage": 0.682,
+    "confirmedAt": "2026-12-08T13:35:33.598Z",
+    "recordingSecondsAtConfirmation": 43,
     "postRollSeconds": 5,
-    "monitoringSecondsAtConfirmation": 210
+    "monitoringSecondsAtConfirmation": 209
   },
   "completionDetector": {
     "status": "CONFIRMED",
@@ -66,7 +66,7 @@
       "type": "progress",
       "generation": 0,
       "active": true,
-      "elapsedSeconds": 195.48,
+      "elapsedSeconds": 195.65,
       "detection": {
         "sixBallCount": 0,
         "yellowRingCoverage": 0,
@@ -92,7 +92,7 @@
     "details": [],
     "evidence": "FLV_CONTINUOUS_DATA"
   },
-  "liveMonitoringStartedAt": "2026-12-07T13:32:05.781Z",
+  "liveMonitoringStartedAt": "2026-12-08T13:32:04.813Z",
   "recordingStartPolicy": {
     "minBalls": 5,
     "stableSeconds": 0.6,
@@ -101,43 +101,43 @@
     "latestStartBeijing": "21:35:30",
     "maxMonitoringSeconds": 900
   },
-  "recordingStartedAt": "2026-12-07T13:34:58.955Z",
-  "recordingStartedAtTaipei": "2026-12-07 21:34:58 Asia/Taipei",
+  "recordingStartedAt": "2026-12-08T13:34:51.364Z",
+  "recordingStartedAtTaipei": "2026-12-08 21:34:51 Asia/Taipei",
   "recordingStartReason": "FIVE_BALLS_CONFIRMED",
   "recordingStartEvidence": {
     "sixBallCount": 5,
     "minSixBallCount": 5,
-    "stableSeconds": 0.601,
+    "stableSeconds": 0.603,
     "samples": 7,
-    "yellowRingCoverage": 0.734,
+    "yellowRingCoverage": 0.739,
     "profile": "macao",
     "layoutOffset": [
       4,
       0
     ],
-    "confirmedAt": "2026-12-07T13:34:58.678Z"
+    "confirmedAt": "2026-12-08T13:34:51.189Z"
   },
-  "monitoringSecondsBeforeRecording": 173.17,
-  "recordingEndedAt": "2026-12-07T13:35:41.154Z",
-  "recordingEndedAtTaipei": "2026-12-07 21:35:41 Asia/Taipei",
-  "wallRecordSeconds": 42,
+  "monitoringSecondsBeforeRecording": 166.55,
+  "recordingEndedAt": "2026-12-08T13:35:39.655Z",
+  "recordingEndedAtTaipei": "2026-12-08 21:35:39 Asia/Taipei",
+  "wallRecordSeconds": 48,
   "mediaActivity": {
     "flvActive": true,
     "mediaRecent": true,
     "flvEofAgeMs": null,
-    "flvBytes": 60577302,
+    "flvBytes": 65488778,
     "segments": 0,
     "counts": {
       "flv": 1
     }
   },
   "wallMonitoringSeconds": 215,
-  "rawMp4Bytes": 6508878,
+  "rawMp4Bytes": 7628717,
   "reencoded": false,
   "github": {
-    "runId": "47831314462",
-    "runNumber": "104",
+    "runId": "48070906143",
+    "runNumber": "105",
     "runAttempt": "1",
-    "headSha": "b2ed89d138013caf9e7d1f1195e1ce55fa3fd6c3"
+    "headSha": "8e4d7400d7fa9216f88a08104cfcc9737935ae2a"
   }
 }
