@@ -1,11 +1,11 @@
 {
-  "capturedAt": "2026-12-10T13:06:47.610Z",
-  "hongKongDate": "2026-12-10",
-  "taipeiDate": "2026-12-10",
-  "dateCompact": "20261210",
+  "capturedAt": "2026-12-11T13:07:02.725Z",
+  "hongKongDate": "2026-12-11",
+  "taipeiDate": "2026-12-11",
+  "dateCompact": "20261211",
   "year": "2026",
   "month": "12",
-  "day": "10",
+  "day": "11",
   "calendarYear": 2026,
   "calendarMonth": 12,
   "calendarReadable": true,
@@ -24,7 +24,7 @@
     24,
     27
   ],
-  "isDrawDay": true,
+  "isDrawDay": false,
   "drawStatusSource": "calendar-dom-circle-detection",
   "news": "无",
   "newsStatus": "无",
@@ -35,7 +35,7 @@
     "monthMatchesExpected": true,
     "expectedYear": 2026,
     "expectedMonth": 12,
-    "expectedDay": 10,
+    "expectedDay": 11,
     "drawDates": [
       1,
       3,
@@ -50,7 +50,7 @@
       24,
       27
     ],
-    "isDrawDay": true,
+    "isDrawDay": false,
     "reason": "calendar-dom-circle-detection",
     "diagnostics": {
       "rootCandidateCount": 30,
@@ -260,9 +260,9 @@
       "finalUrl": "https://bet.hkjc.com/ch/marksix/fixtures",
       "title": "香港賽馬會 - 六合彩",
       "status": 200,
-      "capturedAt": "2026-12-10T13:06:30.370Z",
-      "hongKongDate": "2026-12-10",
-      "dateCompact": "20261210",
+      "capturedAt": "2026-12-11T13:06:46.069Z",
+      "hongKongDate": "2026-12-11",
+      "dateCompact": "20261211",
       "screenshotMode": "viewport-with-browser-frame",
       "waitSeconds": 12,
       "viewport": {
@@ -279,7 +279,7 @@
         "monthMatchesExpected": true,
         "expectedYear": 2026,
         "expectedMonth": 12,
-        "expectedDay": 10,
+        "expectedDay": 11,
         "drawDates": [
           1,
           3,
@@ -294,7 +294,7 @@
           24,
           27
         ],
-        "isDrawDay": true,
+        "isDrawDay": false,
         "reason": "calendar-dom-circle-detection",
         "diagnostics": {
           "rootCandidateCount": 30,
@@ -493,9 +493,9 @@
       "finalUrl": "https://corporate.hkjc.com/zh-HK/news-and-publications/corporate-news?y=2026&m=12",
       "title": "新聞 - 新聞及刊物 - 馬會知多少 - 香港賽馬會",
       "status": 200,
-      "capturedAt": "2026-12-10T13:06:47.435Z",
-      "hongKongDate": "2026-12-10",
-      "dateCompact": "20261210",
+      "capturedAt": "2026-12-11T13:07:02.288Z",
+      "hongKongDate": "2026-12-11",
+      "dateCompact": "20261211",
       "screenshotMode": "viewport-with-browser-frame",
       "waitSeconds": 12,
       "viewport": {
