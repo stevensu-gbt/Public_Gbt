@@ -3,23 +3,23 @@
   "site": "hkjc",
   "task": "oncc-real-live-record",
   "recordMode": "live-end-or-900s-h264-compress-if-needed",
-  "capturedAt": "2026-12-10T13:28:40.621Z",
-  "capturedAtTaipei": "2026-12-10 21:28:40 Asia/Taipei",
-  "taipeiDate": "2026-12-10",
+  "capturedAt": "2026-12-12T13:28:54.029Z",
+  "capturedAtTaipei": "2026-12-12 21:28:54 Asia/Taipei",
+  "taipeiDate": "2026-12-12",
   "liveUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
   "targetUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
   "finalUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
-  "lastObservedUrl": "https://tv.on.cc/?page=live&liveID=event_20191022_114028_6573",
+  "lastObservedUrl": "https://tv.on.cc/",
   "maxRecordSeconds": 900,
   "recordEndTimeTaipei": null,
-  "effectiveRecordSeconds": 110.64,
-  "videoPreset": "fast",
+  "effectiveRecordSeconds": 654.12,
+  "videoPreset": "veryfast",
   "videoTargetBytes": 41500000,
   "videoHardLimitBytes": 45000000,
-  "videoKbps": 1500,
-  "videoMaxrateKbps": 1590,
-  "videoBufsizeKbps": 3180,
-  "latestMp4Bytes": 19500064,
+  "videoKbps": 507,
+  "videoMaxrateKbps": 523,
+  "videoBufsizeKbps": 1046,
+  "latestMp4Bytes": 25693831,
   "outputFiles": [
     "before-record.png",
     "ready-record.png",
@@ -27,32 +27,17 @@
     "latest.mp4",
     "ffmpeg-x11grab.log",
     "ffmpeg-validate.log",
+    "ffmpeg-compress.log",
     "latest.json"
   ],
   "mediaCandidates": [],
-  "recoveryCount": 0,
-  "stopReason": "SEVEN_BALLS_CONFIRMED",
+  "recoveryCount": 15,
+  "stopReason": "MAX_DURATION",
   "confirmedLiveEnd": false,
-  "sevenBallConfirmed": true,
-  "sevenBallCompletion": {
-    "allSeven": true,
-    "ballCount": 7,
-    "emptyObserved": true,
-    "stableSeconds": 1.002,
-    "samples": 11,
-    "armedAgeSeconds": 1.903,
-    "layoutOffset": [
-      0,
-      0
-    ],
-    "profile": "hkjc",
-    "confirmedAt": "2026-12-10T13:34:45.153Z",
-    "recordingSecondsAtConfirmation": 105,
-    "postRollSeconds": 5,
-    "monitoringSecondsAtConfirmation": 365
-  },
+  "sevenBallConfirmed": false,
+  "sevenBallCompletion": null,
   "completionDetector": {
-    "status": "CONFIRMED",
+    "status": "NO_MATCH",
     "fps": 10,
     "stableSeconds": 1,
     "postRollSeconds": 5,
@@ -68,7 +53,7 @@
     "details": [
       {
         "index": 0,
-        "time": 18.974302,
+        "time": 18.055705,
         "readyState": 4,
         "paused": false,
         "ended": false,
@@ -76,12 +61,12 @@
         "width": 680,
         "height": 383,
         "visible": true,
-        "frames": 29
+        "frames": 4
       }
     ],
     "evidence": "VIDEO_PROGRESS"
   },
-  "liveMonitoringStartedAt": "2026-12-10T13:28:40.638Z",
+  "liveMonitoringStartedAt": "2026-12-12T13:28:54.043Z",
   "recordingStartPolicy": {
     "minBalls": 5,
     "stableSeconds": 0.6,
@@ -90,32 +75,32 @@
     "latestStartBeijing": "21:33:00",
     "maxMonitoringSeconds": 900
   },
-  "recordingStartedAt": "2026-12-10T13:33:00.461Z",
-  "recordingStartedAtTaipei": "2026-12-10 21:33:00 Asia/Taipei",
+  "recordingStartedAt": "2026-12-12T13:33:00.009Z",
+  "recordingStartedAtTaipei": "2026-12-12 21:33:00 Asia/Taipei",
   "recordingStartReason": "LATE_START_FALLBACK",
   "recordingStartEvidence": null,
-  "monitoringSecondsBeforeRecording": 259.82,
-  "recordingEndedAt": "2026-12-10T13:34:51.493Z",
-  "recordingEndedAtTaipei": "2026-12-10 21:34:51 Asia/Taipei",
-  "wallRecordSeconds": 111,
+  "monitoringSecondsBeforeRecording": 245.97,
+  "recordingEndedAt": "2026-12-12T13:43:54.699Z",
+  "recordingEndedAtTaipei": "2026-12-12 21:43:54 Asia/Taipei",
+  "wallRecordSeconds": 655,
   "mediaActivity": {
     "flvActive": false,
     "mediaRecent": true,
     "flvEofAgeMs": null,
     "flvBytes": 0,
-    "segments": 132,
+    "segments": 74,
     "counts": {
-      "manifest": 65,
-      "segment": 66
+      "manifest": 3,
+      "segment": 37
     }
   },
-  "wallMonitoringSeconds": 371,
-  "rawMp4Bytes": 19500064,
-  "reencoded": false,
+  "wallMonitoringSeconds": 901,
+  "rawMp4Bytes": 57921043,
+  "reencoded": true,
   "github": {
-    "runId": "48556564336",
-    "runNumber": "175",
+    "runId": "48979811508",
+    "runNumber": "177",
     "runAttempt": "1",
-    "headSha": "1dab62cba73c7c2eef1efea2bd39e1a77777dd1b"
+    "headSha": "03dabfd128d4c427989c82301138f4261a99e9e2"
   }
 }
