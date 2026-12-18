@@ -1,5 +1,5 @@
 # Auto-generated redirect target URL list.
-# Generated at: 2026-12-17T20:31:31.471Z
+# Generated at: 2026-12-18T20:31:03.052Z
 # Source: https://macau-jc8.com/
-https://d2.xiyangjia.com/pc/
 https://d2.innocenhigh.com/pc/
+https://d2.xiyangjia.com/pc/
