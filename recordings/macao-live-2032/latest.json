@@ -3,23 +3,23 @@
   "site": "macao",
   "task": "macao-live-2032-record",
   "recordMode": "live-end-or-900s-h264-compress-if-needed",
-  "capturedAt": "2026-12-27T13:32:05.752Z",
-  "capturedAtTaipei": "2026-12-27 21:32:05 Asia/Taipei",
-  "taipeiDate": "2026-12-27",
+  "capturedAt": "2026-12-28T13:32:06.340Z",
+  "capturedAtTaipei": "2026-12-28 21:32:06 Asia/Taipei",
+  "taipeiDate": "2026-12-28",
   "liveUrl": "https://d2.xiyangjia.com/pc/#/live/2032",
   "targetUrl": "https://d2.xiyangjia.com/pc/#/live/2032",
   "finalUrl": "https://d2.xiyangjia.com/pc/#/live/2032",
   "lastObservedUrl": "https://d2.xiyangjia.com/pc/#/live/2032",
   "maxRecordSeconds": 900,
   "recordEndTimeTaipei": null,
-  "effectiveRecordSeconds": 40.64,
+  "effectiveRecordSeconds": 37.6,
   "videoPreset": "fast",
   "videoTargetBytes": 41500000,
   "videoHardLimitBytes": 45000000,
   "videoKbps": 1500,
   "videoMaxrateKbps": 1590,
   "videoBufsizeKbps": 3180,
-  "latestMp4Bytes": 7113607,
+  "latestMp4Bytes": 6339367,
   "outputFiles": [
     "before-record.png",
     "ready-record.png",
@@ -37,22 +37,22 @@
   "sevenBallCompletion": {
     "allSeven": true,
     "ballCount": 7,
-    "emptyObserved": false,
-    "fallbackMode": "NO_EMPTY_RING",
-    "stableSeconds": 2.02,
-    "samples": 21,
+    "emptyObserved": true,
+    "fallbackMode": null,
+    "stableSeconds": 1.007,
+    "samples": 11,
     "transientMisses": 0,
-    "recordingElapsedSeconds": 186.698,
+    "recordingElapsedSeconds": 189.461,
     "profile": "macao",
     "layoutOffset": [
-      -4,
+      0,
       0
     ],
-    "yellowRingCoverage": 0.398,
-    "confirmedAt": "2026-12-27T13:35:12.773Z",
-    "recordingSecondsAtConfirmation": 35,
+    "yellowRingCoverage": 0.68,
+    "confirmedAt": "2026-12-28T13:35:16.079Z",
+    "recordingSecondsAtConfirmation": 32,
     "postRollSeconds": 5,
-    "monitoringSecondsAtConfirmation": 187
+    "monitoringSecondsAtConfirmation": 190
   },
   "completionDetector": {
     "status": "CONFIRMED",
@@ -66,22 +66,22 @@
       "type": "progress",
       "generation": 0,
       "active": true,
-      "elapsedSeconds": 180.54,
+      "elapsedSeconds": 180.41,
       "detection": {
-        "sixBallCount": 0,
-        "yellowRingCoverage": 0,
+        "sixBallCount": 6,
+        "yellowRingCoverage": 0.738,
         "fullySeated": false,
         "fullCandidate": false,
         "layoutOffset": [
-          0,
+          4,
           0
         ],
-        "emptyObserved": false,
+        "emptyObserved": true,
         "candidateSamples": 0,
         "frames": 1800,
         "candidateFrames": 0,
         "maxSixBallCount": 6,
-        "everEmptyObserved": false
+        "everEmptyObserved": true
       }
     }
   },
@@ -92,7 +92,7 @@
     "details": [],
     "evidence": "FLV_CONTINUOUS_DATA"
   },
-  "liveMonitoringStartedAt": "2026-12-27T13:32:05.765Z",
+  "liveMonitoringStartedAt": "2026-12-28T13:32:06.350Z",
   "recordingStartPolicy": {
     "minBalls": 5,
     "stableSeconds": 0.6,
@@ -101,43 +101,43 @@
     "latestStartBeijing": "21:35:30",
     "maxMonitoringSeconds": 900
   },
-  "recordingStartedAt": "2026-12-27T13:34:37.633Z",
-  "recordingStartedAtTaipei": "2026-12-27 21:34:37 Asia/Taipei",
+  "recordingStartedAt": "2026-12-28T13:34:44.235Z",
+  "recordingStartedAtTaipei": "2026-12-28 21:34:44 Asia/Taipei",
   "recordingStartReason": "FIVE_BALLS_CONFIRMED",
   "recordingStartEvidence": {
     "sixBallCount": 5,
     "minSixBallCount": 5,
-    "stableSeconds": 0.6,
+    "stableSeconds": 0.602,
     "samples": 7,
-    "yellowRingCoverage": 0.719,
+    "yellowRingCoverage": 0.74,
     "profile": "macao",
     "layoutOffset": [
       4,
       0
     ],
-    "confirmedAt": "2026-12-27T13:34:37.280Z"
+    "confirmedAt": "2026-12-28T13:34:43.801Z"
   },
-  "monitoringSecondsBeforeRecording": 151.87,
-  "recordingEndedAt": "2026-12-27T13:35:18.959Z",
-  "recordingEndedAtTaipei": "2026-12-27 21:35:18 Asia/Taipei",
-  "wallRecordSeconds": 41,
+  "monitoringSecondsBeforeRecording": 157.89,
+  "recordingEndedAt": "2026-12-28T13:35:22.391Z",
+  "recordingEndedAtTaipei": "2026-12-28 21:35:22 Asia/Taipei",
+  "wallRecordSeconds": 38,
   "mediaActivity": {
     "flvActive": true,
     "mediaRecent": true,
     "flvEofAgeMs": null,
-    "flvBytes": 61686437,
+    "flvBytes": 41146731,
     "segments": 0,
     "counts": {
       "flv": 1
     }
   },
-  "wallMonitoringSeconds": 193,
-  "rawMp4Bytes": 7113607,
+  "wallMonitoringSeconds": 196,
+  "rawMp4Bytes": 6339367,
   "reencoded": false,
   "github": {
-    "runId": "52115885552",
-    "runNumber": "124",
+    "runId": "52305294600",
+    "runNumber": "125",
     "runAttempt": "1",
-    "headSha": "986bf5c089d278ff9b9378a055e76bca9f1f4ef5"
+    "headSha": "f4ff8809c2bcae10fda43e7dc82dbebce614e189"
   }
 }
